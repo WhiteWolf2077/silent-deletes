@@ -8,7 +8,7 @@ I ran into this in an open-source CRM made with Lovable. An owner removed somebo
 
 Supabase tables have rules for who may read, add, change and delete rows. When a table has no rule for deleting, the database doesn't complain. It answers "ok, 0 rows". The screen only looks for an error, finds none and says it worked. [That's how these rules are meant to work](https://github.com/PostgREST/postgrest/discussions/1844), so the app has to look at what came back.
 
-I looked up the history of the 16 buttons from the table below. The table and its rules always came first. In 9 cases the button was added about a month or more later, and nobody went back for the missing rule.
+I looked up the history of the 16 buttons from the table below. 14 of them never worked, because there never was a rule for them. In 10 cases the button was added between about four weeks and seven months after the table, and nobody went back for the missing rule. The other two, both in one project, worked at first and stopped when the rules were tightened.
 
 ## What I counted
 

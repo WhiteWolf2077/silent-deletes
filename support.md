@@ -33,7 +33,7 @@ Then delete one test booking and refresh. If it's back again, write to me and I'
 2. In a later message, ask for a delete button.
 3. Press it and refresh.
 
-*Cause.* The rules get written with the table and the button comes later, in 9 of the 16 cases about a month or more. The API answers 204 without an error when the rules filter everything out, and the generated code only looks at `error`.
+*Cause.* The rules get written with the table and the button comes later, in 10 of the 16 cases about four weeks or more. Two buttons worked at first and broke when the rules were tightened. The API answers 204 without an error when the rules filter everything out, and the generated code only looks at `error`.
 
 *What I'd change.*
 1. When the agent writes `.delete()` or `.update()`, it looks for a rule for that command. If there is none, it asks the user who may do it, because that's a decision about people's data.
